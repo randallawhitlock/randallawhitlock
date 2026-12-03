@@ -10,7 +10,6 @@ Frontend engineer with ~8 years shipping production React, Vue and TypeScript. I
 
 **[coderetain](https://github.com/randallawhitlock/coderetain)**: Spaced-repetition trainer for developers, built in React + TypeScript. Each two-minute lesson ends in a coding challenge that's graded by tests running in a sandbox in your browser. The concept then comes back later as a different piece of code testing the same idea. Ships 23 concepts across JavaScript, React, Vue and TypeScript, with 188 tests.
 
-**[job-search-assistant](https://github.com/randallawhitlock/job-search-assistant)**: Job search tool with three parts. A Chrome extension captures LinkedIn postings, a Flask API pulls more from ATS boards and tailors resumes with Claude, Gemini or ChatGPT, and a strict-TypeScript React dashboard tracks applications.
 
 ## What I've shipped before
 
