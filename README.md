@@ -8,7 +8,7 @@ Frontend engineer with ~8 years shipping production React, Vue and TypeScript. I
 
 **[sales-call-simulator](https://github.com/randallawhitlock/sales-call-simulator)** — React 19 + TypeScript three-pane call screen backed by a Python/FastAPI core. Learners talk to an AI customer, research plans on the same screen, and get a debrief where every finding links to the exact line of the call. The AI judge has to quote a real utterance id before a penalty counts, and a canary-string test proves hidden case data never reaches the browser. CI runs lint, typecheck, Vitest and build on every push.
 
-**[coderetain](https://github.com/randallawhitlock/coderetain)**: Spaced-repetition trainer for developers, built in React + TypeScript. Each two-minute lesson ends in a coding challenge that's graded by tests running in a sandbox in your browser. The concept then comes back later as a different piece of code testing the same idea. Ships 23 concepts across JavaScript, React, Vue and TypeScript, with 188 tests.
+**[coderetain](https://github.com/CodeRetain/coderetain)**: Spaced-repetition trainer for developers, built in React + TypeScript. Each two-minute lesson ends in a coding challenge that's graded by tests running in a sandbox in your browser. The concept then comes back later as a different piece of code testing the same idea. Covers JavaScript, React, Vue and TypeScript.
 
 
 ## What I've shipped before
