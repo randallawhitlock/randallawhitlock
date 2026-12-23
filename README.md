@@ -2,7 +2,7 @@
 
 Frontend and full-stack software engineer in Clearwater, Florida. I've spent about eight years building for the web, mostly in Vue, React and TypeScript, with backend work in PHP, Node.js and Python.
 
-[LinkedIn](https://www.linkedin.com/in/randallwhitlock) | randallawhitlock@gmail.com
+**[See my portfolio](https://randallawhitlock.github.io)** | [LinkedIn](https://www.linkedin.com/in/randallwhitlock) | randallawhitlock@gmail.com
 
 ## What I'm building
 
