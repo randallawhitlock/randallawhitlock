@@ -1,27 +1,30 @@
 # Randall Whitlock
 
-Frontend engineer with ~8 years shipping production React, Vue and TypeScript. I build complex interfaces, and lately I spend a lot of time on the other side of the screen too: writing coding tasks, test suites and rubrics that grade whether AI models actually got the UI right.
+Frontend and full-stack software engineer in Clearwater, Florida. I've spent about eight years building for the web, mostly in Vue, React and TypeScript, with backend work in PHP, Node.js and Python.
 
-📍 Clearwater, FL · [LinkedIn](https://www.linkedin.com/in/randallwhitlock) · randallawhitlock@gmail.com
+[LinkedIn](https://www.linkedin.com/in/randallwhitlock) | randallawhitlock@gmail.com
 
 ## What I'm building
 
-**[sales-call-simulator](https://github.com/randallawhitlock/sales-call-simulator)** — React 19 + TypeScript three-pane call screen backed by a Python/FastAPI core. Learners talk to an AI customer, research plans on the same screen, and get a debrief where every finding links to the exact line of the call. The AI judge has to quote a real utterance id before a penalty counts, and a canary-string test proves hidden case data never reaches the browser. CI runs lint, typecheck, Vitest and build on every push.
+**Statecraft** is a story game you play by writing React. A knight named Lyra remembers you fixing her bridge yesterday, and you don't. Each lesson repairs something in her world: a variable makes a road sign show the right town, a click handler opens a gate. The plan is six worlds and 54 lessons, and the first ten are playable. Player code runs in background workers and sandboxed frames, and I'm still moving the last few older missions over. It's built with React 19, TypeScript, Vite and Tailwind CSS. The repo is private while I finish it.
 
-**[coderetain](https://github.com/CodeRetain/coderetain)**: Spaced-repetition trainer for developers, built in React + TypeScript. Each two-minute lesson ends in a coding challenge that's graded by tests running in a sandbox in your browser. The concept then comes back later as a different piece of code testing the same idea. Covers JavaScript, React, Vue and TypeScript.
+**[evalcn](https://github.com/randallawhitlock/evalcn)** is a set of accessible React components for reviewing AI answers: comparing two side by side, scoring against a rubric, and seeing results across test runs. It's built with React, TypeScript and Tailwind CSS, and it's in early development.
 
+## What I've worked on
 
-## What I've shipped before
+- **Course builder, KnowBe4.** Every security course used to be its own coding project. I built a templated app so designers could put courses together from prebuilt components and publish without an engineer. Course development got about twice as fast.
+- **Localization, KnowBe4.** I led moving our courses into more than 20 languages, including layouts that read right to left.
+- **Accessibility, KnowBe4.** I took the compliance product from failing to full WCAG compliance. We did the work in house, down to how a screen reader moves through a Vue 2 app.
+- **Bug hunting, KnowBe4.** I fixed hundreds of bugs across customer accounts, using Datadog to catch failures early.
+- **Rewrite, Everyday Health Group.** As lead frontend engineer, I led a rewrite in Vue 3, Nuxt and TypeScript to move off a tangled PHP monolith. I coordinated contract developers and set the team's standards, tests and CI/CD.
 
-- **Accessibility overhaul (KnowBe4)** — took a SaaS product's WCAG grade from failing to full compliance.
-- **Templated courseware app (KnowBe4)** — let non-technical designers publish SCORM/HTML-compliant courses without waiting on engineering.
-- **Lead Frontend (Everyday Health Group)** — high-traffic consumer health pages.
-- **Production debugging at scale** — resolved hundreds of tenant-specific bugs on a compliance SaaS using Datadog.
+## AI evaluation
 
-## AI evaluation work
+I'm a contract engineer who checks code that AI models write. I compare answers, write the rubrics they're scored with, build tests that catch repeated mistakes, and write long coding tasks with browser tests that decide whether the work was really done.
 
-Contract engineer on model alignment and evaluation: multi-step coding tasks with reference implementations, Playwright test suites as objective success criteria, adversarial datasets aimed at specific model failure modes, and grading autonomous TypeScript migrations on a large open-source monorepo.
+## Tools I work with
 
-## Stack
-
-`TypeScript` `React` `Vue` `Vite` `Vitest` `Playwright` `SVG` `Python` `FastAPI` `Anthropic API` `Gemini Live` `LiveKit`
+- **Frontend:** Vue 2 and 3, Nuxt, React, TypeScript, Tailwind CSS, Vite, Webpack, WCAG, SCORM
+- **Backend:** PHP (Yii2, Laravel), Node.js, Express, Python, FastAPI, SQL, PostgreSQL
+- **Testing and operations:** Playwright, linting, CI/CD, Datadog, Git
+- **Automation:** CRM and sales funnels, web scraping, scheduled backups
