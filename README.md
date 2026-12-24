@@ -25,6 +25,6 @@ I'm a contract engineer who checks code that AI models write. I compare answers,
 ## Tools I work with
 
 - **Frontend:** Vue 2 and 3, Nuxt, React, TypeScript, Tailwind CSS, Vite, Webpack, WCAG, SCORM
-- **Backend:** PHP (Yii2, Laravel), Node.js, Express, Python, FastAPI, SQL, PostgreSQL
+- **Backend:** PHP (Yii2, Laravel), Node.js, Express, Python, FastAPI, SQL, MySQL
 - **Testing and operations:** Playwright, linting, CI/CD, Datadog, Git
 - **Automation:** CRM and sales funnels, web scraping, scheduled backups
