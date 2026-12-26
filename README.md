@@ -8,7 +8,7 @@ Frontend and full-stack software engineer in Clearwater, Florida. I've spent abo
 
 **Statecraft** is a story game you play by writing React. A knight named Lyra remembers you fixing her bridge yesterday, and you don't. Each lesson repairs something in her world: a variable makes a road sign show the right town, a click handler opens a gate. The plan is six worlds and 54 lessons, and the first ten are playable. Player code runs in background workers and sandboxed frames, and I'm still moving the last few older missions over. It's built with React 19, TypeScript, Vite and Tailwind CSS. The repo is private while I finish it.
 
-**[evalcn](https://github.com/randallawhitlock/evalcn)** is a set of accessible React components for reviewing AI answers: comparing two side by side, scoring against a rubric, and seeing results across test runs. It's built with React, TypeScript and Tailwind CSS, and it's in early development.
+**[evalcn](https://github.com/randallawhitlock/evalcn)** is a set of accessible React components for reviewing AI answers: comparing two side by side, scoring against a rubric, and seeing results across test runs. It's built with React, TypeScript and Tailwind CSS, and v0.8.0 is released.
 
 ## What I've worked on
 
